@@ -1,0 +1,47 @@
+
+1. Coding Standards
+
+Definition:
+       *Coding standards are a set of guidelines, rules, and best practices that developers follow while writing code. They ensure that the code is consistent, readable, maintainable, and error-free across a team or organization.
+Purpose of Coding Standards.
+       *To make code uniform across developers.
+       *To make it easier for others to understand and modify.
+       *To reduce bugs and improve quality.
+       *To ensure compatibility and scalability of software.
+       *Key Elements of Coding Standards.
+
+Naming Conventions:
+     Example: Use camelCase for variables, PascalCase for classes.
+
+    e.g., studentName, EmployeeDetails.
+
+Indentation and Formatting:
+Consistent use of tabs/spaces, line breaks, and braces.
+
+Comments and Documentation:
+     *Explain logic, especially complex sections of code.
+
+Code Structure and Modularity:
+    * Divide code into functions, classes, and reusable modules.
+
+Error Handling:
+       * Use proper exception handling rather than abrupt program termination.
+       * Security and Performance Practices
+       * Avoid insecure functions, validate inputs, and use efficient algorithms.
+
+
+
+
+          BEBFITS OF STSTIC TESTING :
+
+  ->  Early defect detection:
+         * Static testing helps in early defect detection when they are most easy and cost-effective to fix.
+   
+   ->  Prevention of common issues:
+        * Static testing helps to fix common issues like syntax errors, null pointer exceptions, etc. Addressing these issues early in development helps the teams to avoid problems later.
+
+   ->  Improved code quality: 
+        * Static testing helps to make sure that the code is easy to maintain and well-structured. This leads to a higher quality code.
+
+   ->  Reduced costs:
+        *  Early bug detection in static testing helps to fix them early in the development thus saving time, effort, and cost.
